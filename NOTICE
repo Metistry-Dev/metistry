@@ -1,0 +1,18 @@
+Metistry
+
+Copyright 2026 Legacy Impact Futures Trust
+
+This repository contains the open Metistry specification and its reference
+tooling. Metistry is an AI-native proof registry. It complements the LIFT
+framework.
+
+The specification and tooling in this repository are licensed under the
+Apache License, Version 2.0. See the LICENSE file for terms. A copy of the
+license is available at http://www.apache.org/licenses/LICENSE-2.0
+
+"Metistry" and "Nexus Seal" are trademarks of Exchange Reserve PBLLC
+(https://exchangereserve.org), which also offers the Metistry engine as a
+hosted service. This Apache License applies to the specification and tooling
+in this repository only. It does not grant any right to use the trademarks,
+the hosted engine, or any patents. Patent terms for implementers of the open
+specification are addressed separately by Exchange Reserve PBLLC.

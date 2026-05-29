@@ -1,0 +1,5 @@
+# Local working / scaffolding folder — not part of the published project
+/reference/
+
+# macOS
+.DS_Store
