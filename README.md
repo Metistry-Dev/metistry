@@ -1,5 +1,7 @@
 # Metistry
 
+[![Conformance](https://github.com/Metistry-Dev/metistry/actions/workflows/conformance.yml/badge.svg)](https://github.com/Metistry-Dev/metistry/actions/workflows/conformance.yml)
+
 **Keep the database you already run, or build an AI-native proof ledger. Every answer comes with proof.**
 
 The hard part of putting AI on your data was never the AI. It is trusting what comes back.
