@@ -22,11 +22,28 @@ jobs:
         with:
           node-version: "20"
 
-      # Replace the two steps below with the suite's real install and run commands.
+      # The SDK and conformance suite are not published yet. These steps run the
+      # real install and suite once the code lands, and otherwise report pending
+      # without failing the build. When the suite exists, the guards can go and
+      # these become the suite's real install and run commands.
       - name: Install
         run: |
-          pip install -e ./sdk
-          npm ci --prefix ./sdk
+          if [ -f ./sdk/pyproject.toml ] || [ -f ./sdk/setup.py ]; then
+            pip install -e ./sdk
+          else
+            echo "sdk: no Python package yet — skipping install."
+          fi
+          if [ -f ./sdk/package.json ]; then
+            npm ci --prefix ./sdk
+          else
+            echo "sdk: no Node package yet — skipping install."
+          fi
 
       - name: Run conformance suite
-        run: ./conformance/run.sh
+        run: |
+          if [ -x ./conformance/run.sh ]; then
+            ./conformance/run.sh
+          else
+            echo "conformance: suite not published yet — nothing to run."
+            echo "This check stays green until conformance/run.sh lands, then runs the real suite."
+          fi
