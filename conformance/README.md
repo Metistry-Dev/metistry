@@ -26,4 +26,4 @@ The suite runs on every pull request through `.github/workflows/conformance.yml`
 
 ## Conformance and the name
 
-"Metistry" is a trademark of Exchange Reserve PBLLC. The open license covers the specification and the tooling, not the name. An implementation that passes this suite may describe itself as Metistry-conformant. The suite is the objective basis for that claim, which is what keeps the standard meaningful as it spreads.
+"Metistry" is a trademark of Exchange Reserve PBLLC. The open license covers the specification and the tooling, not the name. Conformance is self-certified. Run this suite against your implementation, and once it passes you may use the Metistry-conformant designation under the Metistry trademark and conformance policy. No gatekeeper, no fee, no waiting. Because the suite is public, anyone can re-run it against an implementation to check the claim, so the designation stays trustworthy without a central authority policing it.
