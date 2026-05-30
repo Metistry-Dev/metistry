@@ -138,8 +138,10 @@ The open work is held in stewardship through the [Legacy Impact Futures Trust](h
 
 ## Verify it yourself
 
-Trust should not require taking our word for it. The `/conformance` suite checks that any implementation produces valid proofs and consistent results, and the verifier in `/sdk` lets you confirm a Nexus Seal on your own machine. If a result claims to follow from your data, you can check that claim without calling us.
+Trust should not require taking our word for it. The `/conformance` suite checks that any implementation produces valid proofs and consistent results, and the verifier in `/sdk` lets you confirm a Nexus Seal on your own machine. If a result claims to follow from your data, you can check that claim without calling us. Pass the suite and you may call your implementation Metistry-conformant, with no gatekeeper and no fee. Because the suite is public, anyone can re-run it to check the claim.
 
 ## License and contributing
 
 The specification and tooling here are released under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), with copyright held by the Legacy Impact Futures Trust. Contributions are welcome under the same license. Each commit carries a sign-off (a Developer Certificate of Origin) so the provenance of the project stays as clean as the records it produces. See CONTRIBUTING for details.
+
+"Metistry" and "Nexus Seal" are trademarks of Exchange Reserve PBLLC. The license covers the specification and the tooling, not the marks. See the [Trademark and Conformance Policy](TRADEMARK.md) for how to refer to Metistry and how to use the Metistry-conformant designation.
