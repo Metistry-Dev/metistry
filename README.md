@@ -20,7 +20,7 @@ You have a database that works. Now you want AI that can reason over it and give
 - Your data is copied into a second store that drifts from the source of truth the moment it lands, and now you run two systems instead of one.
 - It pulls what looks similar, not what actually follows. The model gets a pile of related-sounding text and builds a confident answer out of pieces that were never meant to go together.
 
-Three different tools. The same hole underneath. Each one trades away privacy, or your source of truth, or any way to prove the answer is sound.
+Three different tools. The same hole underneath. Each one trades away privacy, or your source of truth, or any way to prove the answer is sound. [See the full side-by-side comparison →](https://dev.metistry.org/compare)
 
 Metistry does not ask for these trade-offs.
 
@@ -43,7 +43,7 @@ pip install metistry
 npm install @metistry/sdk
 ```
 
-Get a key at dev.metistry.org, then:
+Get a key at [dev.metistry.org](https://dev.metistry.org), then:
 
 ```
 metistry login
@@ -103,7 +103,7 @@ The SDK (Python and TypeScript) and the CLI cover the full loop: connect a datab
 
 ## Getting an API key
 
-1. Go to dev.metistry.org and create an account.
+1. Go to [dev.metistry.org](https://dev.metistry.org) and create an account.
 2. Create a project. A project maps to one connected database.
 3. Generate an API key from the project dashboard.
 4. Set it as `METISTRY_API_KEY` in your environment, or run `metistry login` and paste it once.
@@ -122,7 +122,7 @@ Keys are scoped per project. You can rotate or revoke them from the dashboard at
 
 ## Open by design, stewarded for generations
 
-The specification and the developer tooling in this repository are open, released under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). You can read the spec, build against it, run the conformance suite, and verify proofs independently. The engine that runs the reasoning is offered as a service through dev.metistry.org.
+The specification and the developer tooling in this repository are open, released under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). You can read the spec, build against it, run the conformance suite, and verify proofs independently. The engine that runs the reasoning is offered as a hosted service — [request access at dev.metistry.org](https://dev.metistry.org).
 
 The open work is held in stewardship through the [Legacy Impact Futures Trust](https://legacyfutures.org), so the standard belongs to the institutions and communities that build on it, not to any single company or person. Open where openness builds trust. Stewarded so it outlasts any one of us.
 
