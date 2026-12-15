@@ -13,13 +13,13 @@ The key words MUST, MUST NOT, REQUIRED, SHOULD, SHOULD NOT, and MAY are interpre
 ## Contents
 
 1. **Scope and goals.** What the specification covers, and what it deliberately leaves to the implementation.
-2. **Terminology.** The defined terms used throughout.
-3. **The data model.** The Atomic State Entry and the PROVES structure. How a record captures what changed and the proof binding it.
+2. **[Terminology](02-terminology.md).** The defined terms used throughout. *Informative draft.*
+3. **[The data model](03-data-model.md).** The Atomic State Entry and the PROVES structure. How a record captures what changed and the proof binding it. *Informative draft.*
 4. **Lattice.** The relational context layer. Topology and Trace, and schema that emerges through use.
 5. **Concordance.** Coordination across reasoning and proof, and the Tier model, 0 through 5.
 6. **MQL.** The SQL-compatible query language, with its proof-aware and topology-aware extensions.
-7. **Proof of Change.** What a proof asserts, the Nexus Seal and evidence convergence, and how a seal is verified.
+7. **[Proof of Change](07-proof-of-change.md).** What a seal holds, how a seal is referenced and checked, keys and verifiers. *Early access: the Nexus Seal is in production use in early implementations. Section 7.6 is published in full. The exact serialization of a sealed entry is available to implementers on request, from [contact@proofofchange.org](mailto:contact@proofofchange.org).*
 8. **Conformance.** Conformance classes, the normative requirements, and the relationship to the suite in /conformance.
 9. **Versioning.** How the specification is versioned, and how changes are proposed and adopted.
 
-Normative text for each section lands here as it is finalized in the source specification.
+Normative text for each section lands here as it is finalized in the source specification. Sections 2 and 3 are published as informative drafts, and section 7.6 (referencing a seal from another specification) is published in full as a draft, so that other open specifications have stable terms to link to.
